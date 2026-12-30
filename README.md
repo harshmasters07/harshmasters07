@@ -29,6 +29,7 @@ Systems engineer specializing in Python automation, QA test frameworks (Robot Fr
 
 ## Projects
 
+- [unlucky-2026-edition](https://github.com/harshmasters07/unlucky-2026-edition) - A modernised fork of Ming Li's dice-driven Java RPG. I made it build again, gave it its first test suite, and fixed two gameplay bugs the tests exposed.
 - [aws-codedeploy-static-site](https://github.com/harshmasters07/aws-codedeploy-static-site) - A static site deployed to EC2 with AWS CodeDeploy. A 2019 college project, repaired in 2026 with tested lifecycle hooks and CI.
 
 ---
