@@ -27,13 +27,9 @@ Systems engineer specializing in Python automation, QA test frameworks (Robot Fr
 
 ---
 
-## Open Source Contributions
+## Projects
 
-*This section will be updated with pinned open-source projects.*
-
-### Portfolio Repository
-
-[thevibe-substack-scraper](https://github.com/harshmasters07/thevibe-substack-scraper) - RSS feed scraper for research archival (MIT licensed)
+- [aws-codedeploy-static-site](https://github.com/harshmasters07/aws-codedeploy-static-site) - A static site deployed to EC2 with AWS CodeDeploy. A 2019 college project, repaired in 2026 with tested lifecycle hooks and CI.
 
 ---
 
