@@ -29,8 +29,11 @@ Systems engineer specializing in Python automation, QA test frameworks (Robot Fr
 
 ## Projects
 
-- [unlucky-2026-edition](https://github.com/harshmasters07/unlucky-2026-edition) - A modernised fork of Ming Li's dice-driven Java RPG. I made it build again, gave it its first test suite, and fixed two gameplay bugs the tests exposed.
+- [unlucky-2026-edition](https://github.com/harshmasters07/unlucky-2026-edition) - A modernised fork of Ming Li's dice-driven Java RPG. I made it build again, gave it its first tests, and fixed six bugs, including a last level that nobody could finish.
 - [aws-codedeploy-static-site](https://github.com/harshmasters07/aws-codedeploy-static-site) - A static site deployed to EC2 with AWS CodeDeploy. A 2019 college project, repaired in 2026 with tested lifecycle hooks and CI.
+- [django-practice-blog](https://github.com/harshmasters07/django-practice-blog) - A small Django blog with drafts and scheduled posts. It grew out of a 2020 starter project by Purva Patel whose home page crashed.
+
+I do this work with [Claude Code](https://claude.com/claude-code), and the commits name it as co-author.
 
 ---
 
@@ -42,4 +45,4 @@ Systems engineer specializing in Python automation, QA test frameworks (Robot Fr
 
 ---
 
-*Lead System Engineer at AT&T | Previously Senior Test Engineer at Amdocs | Software Engineer at Thinklusive Inc*
+*Lead System Engineer at AT&T | Previously at Thinklusive, on contract for Amdocs*
